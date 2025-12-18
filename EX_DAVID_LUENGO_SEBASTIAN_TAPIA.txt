@@ -1,0 +1,9 @@
+Para la siguiente clase
+
+modelo de base de datos físico
+complementar justificación el proyecto con referencia real (referenciar las fuentes apa 7)
+
+puerto 5432
+contraseña 123456
+
+C:\Users\eluen\Documents\GitHub\Portafolio-de-Titulo
